@@ -1,0 +1,7 @@
+﻿pair_id,left_pole,left_score_1to5,left_evidence,right_pole,right_score_1to5,right_evidence,appropriateness_comment,reviewer,review_status,date,artifact_version
+01,抽象,,,模拟,,,,,pending,,
+02,实用,,,修饰,,,,,pending,,
+03,致密,,,稀疏,,,,,pending,,
+04,多维,,,一维,,,,,pending,,
+05,创新,,,通用,,,,,pending,,
+06,简洁,,,冗余,,,,,pending,,
