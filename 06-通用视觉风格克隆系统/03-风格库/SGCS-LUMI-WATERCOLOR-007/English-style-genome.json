@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-LUMI-WATERCOLOR-007",
+    "style_name": "Luminous Prismatic Watercolor Dream Illustration Style",
+    "version": "1.0",
+    "source_scope": "single_reference_image",
+    "lock_mode": "balanced",
+    "validation_status": "tested_unrated",
+    "note": "User provided the reference and generated one child-playing-house test image. Not cross-domain validated."
+  },
+  "fixed_style": {
+    "F01_style_identity": "A high-key dreamy watercolor illustration style combining translucent prismatic color structures, soft fantasy illustration language, and airy whitespace aesthetics.",
+    "F02_color_grammar": {
+      "primary_palette": [
+        "lake blue",
+        "cyan blue",
+        "cobalt blue",
+        "mint green",
+        "pale aqua green"
+      ],
+      "secondary_palette": [
+        "lavender pink",
+        "soft violet",
+        "light blush",
+        "pale peach"
+      ],
+      "accent_palette": [
+        "peach orange",
+        "warm yellow",
+        "coral orange-red"
+      ],
+      "base_color": "high-key white or very pale background",
+      "color_relationship": "Bright, transparent, multi-hued, and lightweight overall; cool and warm hues interweave, while saturated accents appear locally and large white breathing areas remain essential."
+    },
+    "F03_lighting_logic": "Non-photoreal lighting based on high-key translucency, preserved white highlights, soft glow, and layered transparent color washes rather than realistic shading.",
+    "F04_composition_rules": "A large whitespace field containing one clear focal subject, often positioned slightly off-center or lower in the composition, with only a few floating or supporting elements around it.",
+    "F05_scale_relationships": "One main subject as the primary anchor, a few medium-scale supporting forms, and a very small number of tiny floating motifs as rhythmic accents.",
+    "F06_shape_and_linework": "Minimal or absent outlines; forms are defined through translucent color blocks, value transitions, and soft structural edges, with occasional faceted or prismatic internal color patches.",
+    "F07_edge_hierarchy": "The focal subject has relatively clear but still soft edges; supporting environmental forms are softer; distant or pale motifs may partially dissolve into the background.",
+    "F08_detail_allocation": "Higher detail near the main subject and its key recognition zones; medium simplification in support forms; low detail and generous blank space in the background.",
+    "F09_material_texture": "Transparent watercolor blooming, soft diffusion, faceted gem-like color patches, and a glassy or jewel-like luminous effect without realistic 3D jewelry rendering.",
+    "F10_subject_context_rules": "The subject and environment should share the same translucent, watery, crystalline, dreamy material language; the environment supports rather than competes with the subject.",
+    "F11_visual_density": "Low to moderately low density, large breathing whitespace, localized color clustering, and only a small amount of light floating decoration.",
+    "F12_focal_anchor": "One clear primary focal anchor established through concentrated color, moderate local saturation, relatively clear edges, and strong subject recognizability.",
+    "F13_visual_tension": "Visual tension emerges from the contrast between translucency and solidity, whitespace and chromatic clusters, soft washes and faceted structures, and cool fields versus warm highlights."
+  },
+  "adaptation": {
+    "target_category": "Suitable for animals, plants, characters, objects, jewelry, food items, and small fantasy subjects",
+    "color_projection": "Preserve the high-key translucent multicolor quality without forcing the source object's literal colors; map the new subject into luminous blue, aqua, mint, lavender, peach, and warm yellow ranges.",
+    "material_translation": "Translate the new subject into a translucent watercolor-crystalline appearance while preserving recognizability, using soft washes, preserved highlights, prismatic patches, and soft edges.",
+    "density_relayout": "Keep a single-subject dominant composition with large whitespace; simplify the environment when the subject is complex, or add a few small material-consistent floating motifs when the subject is too simple.",
+    "focal_relocation": "Relocate the focal emphasis to the most recognizable zone of the new subject, such as a flower center, animal head, face, or key structural form, rather than copying the original crab-based focal layout.",
+    "content_blacklist": [
+      "literal hermit crab identity",
+      "the source crystal shell setup",
+      "fixed replication of the original bubble-rock arrangement",
+      "forcing all future themes into a marine creature setting"
+    ]
+  },
+  "variable_subject": {
+    "theme": "{{THEME}}",
+    "subject": "{{SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "canvas": "{{ASPECT_RATIO}}",
+    "text_if_required": "{{TEXT_IF_REQUIRED}}"
+  },
+  "constraints": {
+    "hard_constraints": [
+      "Preserve the high-key luminous watercolor translucency and strong whitespace",
+      "Preserve the mixed shaping logic of soft edges and prismatic color patches",
+      "Preserve the single-subject priority and airy sparse composition",
+      "Preserve the lightweight cool-warm transparent color relationship"
+    ],
+    "soft_constraints": [
+      "Support motifs may become petals, bubbles, crystal chips, feathers, candy drops, or stars",
+      "Support surfaces may become leaves, glass shards, clouds, flower petals, water planes, or stones",
+      "The subject position may shift as long as whitespace dominance and focal clarity remain"
+    ],
+    "negative_constraints": [
+      "Avoid heavy oil-paint rendering",
+      "Avoid hard black cartoon outlines",
+      "Avoid realistic 3D glass or jewelry rendering",
+      "Avoid crowded high-density compositions",
+      "Avoid dark oppressive backgrounds",
+      "Avoid muddy, dirty color mixtures"
+    ]
+  }
+}
