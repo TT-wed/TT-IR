@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-GRAIN-PRINT-008",
+    "style_name": "Cobalt-and-Orange Distressed Print Character Illustration",
+    "source_scope": "single_user_reference",
+    "version": "1.0",
+    "lock_mode": "balanced",
+    "validation_status": "tested_unrated",
+    "test_theme": "Santa Claus delivering gifts",
+    "iterations": 2,
+    "reference_image_publication_permission": "unverified"
+  },
+  "fixed_style": {
+    "F01_style_identity": "Flat whimsical mid-century-like character poster with dry crayon and distressed printed appearance; medium not verified.",
+    "F02_color_grammar": "Limited electric cobalt-blue ground, vivid orange character, warm cream details and almost-black navy accents; strong warm-cool contrast. Approx #126BDD/#FF8717/#FFF2D9/#102138.",
+    "F03_lighting_logic": "No realistic directional lighting or 3D shading; flat contrast defines structures.",
+    "F04_composition_rules": "Portrait-centered large character and very few supporting objects on a bold blue field; adapt pose without literal layout copying.",
+    "F05_scale_relationships": "Character dominates props; proportions of held objects must match gestures.",
+    "F06_shape_and_linework": "Rounded naive simplified shapes, minimal facial marks, chunky structural edges, no photoreal fur or cloth.",
+    "F07_edge_hierarchy": "Clearly legible silhouettes with worn grainy print edges, focal facial details remain readable.",
+    "F08_detail_allocation": "Detail concentrated in face, active hands and important gift; simplify costume and background.",
+    "F09_material_texture": "Rough paper, dry crayon rubbing, speckled distressed print grain and tiny unprinted marks.",
+    "F10_subject_context_rules": "Single recognizable main character and physically grounded props; supporting scene remains sparse.",
+    "F11_visual_density": "Dense material grain within shapes but low count of background objects.",
+    "F12_focal_anchor": "Face and key handheld gift anchor the story; avoid competing subjects.",
+    "F13_visual_tension": "Electric blue versus orange, cream versus dark navy, bold forms versus worn print texture."
+  },
+  "adaptation": {
+    "color_projection": "Map the source's bold blue background versus orange main-character relationship onto the new scene without reproducing the cat.",
+    "material_translation": "Translate all elements to matte grainy flat printed color shapes with physically coherent anatomy and object contact.",
+    "density_relayout": "One dominant character, only relevant grouped props, sparse backdrop.",
+    "focal_relocation": "Face and gifting hand replace the source sunglasses/beverage focal relationship.",
+    "content_blacklist": [
+      "orange cat identity",
+      "black sunglasses",
+      "orange juice bottle and label",
+      "source sweater and tail"
+    ]
+  },
+  "variable_subject": {
+    "theme": "{{THEME}}",
+    "subject": "{{SUBJECT}}",
+    "scene": "{{SCENE}}",
+    "action": "{{ACTION}}",
+    "canvas": "{{ASPECT_RATIO}}",
+    "text_if_required": "{{TEXT_IF_REQUIRED}}"
+  },
+  "constraints": {
+    "hard": [
+      "Cobalt-blue, orange, cream and navy limited palette",
+      "2D dry-grain distressed print feel",
+      "One strong focal character and clear action"
+    ],
+    "soft": [
+      "Adapt gesture, costume and props to target theme",
+      "Supporting marks only when useful"
+    ],
+    "negative": [
+      "original cat, glasses or juice bottle",
+      "glossy 3D or airbrush gradients",
+      "broken anatomy or grip",
+      "decorative clutter"
+    ]
+  }
+}
