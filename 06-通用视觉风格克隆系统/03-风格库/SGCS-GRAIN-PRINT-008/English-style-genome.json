@@ -9,7 +9,10 @@
     "validation_status": "tested_unrated",
     "test_theme": "Santa Claus delivering gifts",
     "iterations": 2,
-    "reference_image_publication_permission": "unverified"
+    "reference_image_publication_permission": "unverified",
+    "test_count": 1,
+    "variation_count": 2,
+    "test_scope": "one subject / two orientation variations"
   },
   "fixed_style": {
     "F01_style_identity": "Flat whimsical mid-century-like character poster with dry crayon and distressed printed appearance; medium not verified.",

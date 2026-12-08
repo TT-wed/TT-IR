@@ -9,7 +9,10 @@
     "validation_status": "tested_unrated",
     "test_theme": "Santa Claus delivering gifts",
     "iterations": 2,
-    "reference_image_publication_permission": "unverified"
+    "reference_image_publication_permission": "unverified",
+    "test_count": 1,
+    "variation_count": 2,
+    "test_scope": "one subject / two orientation variations"
   },
   "fixed_style": {
     "F01_style_identity": "纯二维、童趣、夸张简化的复古角色海报；表面像干粉蜡笔与粗颗粒套色印刷，不能证明真实制作工艺。",
