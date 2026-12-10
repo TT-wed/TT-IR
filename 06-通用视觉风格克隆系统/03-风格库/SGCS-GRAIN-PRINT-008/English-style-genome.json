@@ -12,7 +12,8 @@
     "reference_image_publication_permission": "unverified",
     "test_count": 1,
     "variation_count": 2,
-    "test_scope": "one subject / two orientation variations"
+    "test_scope": "one subject / two orientation variations",
+    "note": "One Santa Claus delivering gifts theme was generated twice; the second version only changed orientation, not a new case. Cross-theme validation not completed."
   },
   "fixed_style": {
     "F01_style_identity": "Flat whimsical mid-century-like character poster with dry crayon and distressed printed appearance; medium not verified.",
@@ -30,6 +31,7 @@
     "F13_visual_tension": "Electric blue versus orange, cream versus dark navy, bold forms versus worn print texture."
   },
   "adaptation": {
+    "target_category": "Flat 2D character, animal, product or object illustration with one clear subject; other domains remain untested.",
     "color_projection": "Map the source's bold blue background versus orange main-character relationship onto the new scene without reproducing the cat.",
     "material_translation": "Translate all elements to matte grainy flat printed color shapes with physically coherent anatomy and object contact.",
     "density_relayout": "One dominant character, only relevant grouped props, sparse backdrop.",
@@ -50,16 +52,16 @@
     "text_if_required": "{{TEXT_IF_REQUIRED}}"
   },
   "constraints": {
-    "hard": [
+    "hard_constraints": [
       "Cobalt-blue, orange, cream and navy limited palette",
       "2D dry-grain distressed print feel",
       "One strong focal character and clear action"
     ],
-    "soft": [
+    "soft_constraints": [
       "Adapt gesture, costume and props to target theme",
       "Supporting marks only when useful"
     ],
-    "negative": [
+    "negative_constraints": [
       "original cat, glasses or juice bottle",
       "glossy 3D or airbrush gradients",
       "broken anatomy or grip",
