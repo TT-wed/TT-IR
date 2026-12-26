@@ -36,7 +36,7 @@ Gestalt 原意涉及整体形态，格式塔心理学强调知觉中各部分的
 5. **案例和实践证据**：从作品直接观察哪些特征，哪些结果需读者实验才可验证？
 
 ## 5. 知识库使用规则
-本模块中的“教学示例”只是帮助理解法则的**拟设设计场景**。用户提供案例后另用[案例分析模板](02-案例研究/案例分析模板.md)存档，不能把示例写成已分析的真实作品。
+本模块中的“教学示例”只是帮助理解法则的**拟设设计场景**。用户提供案例后另用[案例分析模板](02-案例库/案例拆解模板.md)存档，不能把示例写成已分析的真实作品。
 
 ## 6. 参考依据
 - Wagemans, J., et al. (2012). *A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure-Ground Organization.* Psychological Bulletin, 138(6), 1172–1217. https://pubmed.ncbi.nlm.nih.gov/22845751/
@@ -45,3 +45,7 @@ Gestalt 原意涉及整体形态，格式塔心理学强调知觉中各部分的
 - Nielsen Norman Group: *Similarity Principle in Visual Design*. https://www.nngroup.com/articles/gestalt-similarity/
 
 > 版本：v0.1；建议方案，后续按可靠学术资料与用户案例持续校订术语及适用条件。
+
+
+## 统一目录入口（2026-12-26）
+**00**概念/分类、**01**十二规则、**02**案例拆解模板（无虚构案例）、**03**跨原则对照实验及CSV、**04**设计实践/跨系统检查、**05**两级视觉感知与错觉。历史多层目录、README已收拢，原文留存于Git提交历史。
