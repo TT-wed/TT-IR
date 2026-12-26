@@ -1,0 +1,22 @@
+rank,fruit_zh,fruit_en,total_sugars_g_per_100g,total_sugars_g_per_80g,data_source,data_status
+1,"葡萄","Grapes",15.5,12.4,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+2,"芒果","Mango",13.6,10.9,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+3,"甜樱桃","Cherries, sweet",12.9,10.3,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+4,"香蕉","Banana",12.2,9.8,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+5,"苹果（带皮）","Apple with skin",10.4,8.3,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+6,"蓝莓","Blueberries",10.0,8.0,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+7,"李子","Plum",9.9,7.9,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+8,"菠萝","Pineapple",9.9,7.9,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+9,"梨","Pear",9.8,7.8,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+10,"橙子","Orange",9.4,7.5,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+11,"杏","Apricot",9.2,7.4,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+12,"猕猴桃","Kiwi fruit",9.0,7.2,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+13,"桃","Peach",8.4,6.7,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+14,"油桃","Nectarine",7.9,6.3,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+15,"哈密瓜类（Cantaloupe）","Melon (cantaloupe)",7.9,6.3,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+16,"木瓜","Papaya",7.9,6.3,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+17,"粉红葡萄柚","Grapefruit, pink",6.9,5.5,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+18,"西瓜","Watermelon",6.2,5.0,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+19,"黑莓","Blackberries",4.9,3.9,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+20,"草莓","Strawberries",4.9,3.9,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
+21,"覆盆子","Raspberries",4.4,3.5,https://infographicsagency.com/charts/low-sugar-fruits-chart/,secondary_aggregation_USDA_SR_Legacy
