@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-BAUHAUS-INFO-013",
+    "name_en": "Bauhaus Modular Editorial Infographic",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "微信图片_20261230020721_301_28.webp",
+      "pixel_size": "1440×2036",
+      "sha256": "12260bd6ddd40e3d02c37c1cdd87aaf4a0fac5cbe46741964e3fbbd584054c75",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "Editorial scientific infographic grammar: Bauhaus Modular Editorial Infographic. Organize evidence before aesthetics.",
+    "F02_color_grammar": "Color roles: 米色纸底、芥末黄、克莱因蓝近似色、赭橙红与黑灰，低饱和辅助色. Adapt by functional contrast, not by copying the source theme.",
+    "F03_lighting_logic": "Flat diagrams, restrained shading when portrait/sketch is present, no unrequested CGI lighting.",
+    "F04_composition_rules": "Composition: 非对称模块网格，地图、环图、条形、历史人物并列；右侧巨大几何拼贴为主锚点. Reflow for new information.",
+    "F05_scale_relationships": "Large primary anchors and subordinate modules; quantitative magnitudes must come from verified data.",
+    "F06_shape_and_linework": "Shape/line grammar: 圆点、粗弧、直线、矩形和抽象几何群，统计单元清晰独立，局部灰阶历史照片",
+    "F07_edge_hierarchy": "Hard critical labels, values and connections; simplify supporting background.",
+    "F08_detail_allocation": "High detail for factual anatomy and data marks; lesser detail for decoration.",
+    "F09_material_texture": "Media/texture: 浅复古纸纹、平涂几何色块；水印不能当装饰复制. Production method is unknown.",
+    "F10_subject_context_rules": "Integrate subject with evidence annotations while segregating quantitative data, map and non-data decorations.",
+    "F11_visual_density": "Cluster density balanced by readable gutters and whitespace.",
+    "F12_focal_anchor": "Focal system: 左侧密集统计模块与右侧巨型几何中心对照，理性网格与弧线活力形成张力",
+    "F13_visual_tension": "Use visible size, directional, warm/cool, and static/dynamic tension without falsifying data.",
+    "F14_typography_layout": "Legible editorial or geometric typography with deliberate hierarchy; exact text composited after generation.",
+    "F15_symbol_geometry": "Symbol and metric rule: 条形、圆环、地图等多类型图表必须独立自洽",
+    "F16_negative_constraints": "Blacklist source-exclusive content (BAUHAUS原文案和专有logo、原历史人物肖像、原数据百分比、底部水印); no fabricated numbers, gibberish labels, wrong anatomy, wrong chart scales or 3D intrusions."
+  },
+  "adaptation": {
+    "subject": "{{new topic / object}}",
+    "audience": "{{audience}}",
+    "canvas": "{{canvas}}",
+    "data": "{{verified CSV and source URLs}}",
+    "color_projection": "Translate color roles, preserve categorical meaning.",
+    "material_translation": "Maintain functional geometry under 2D rendering.",
+    "density_relayout": "Reflow true record count, avoid copying exact placements.",
+    "focal_relocation": "Move focal weight to the new primary evidence.",
+    "content_blacklist": [
+      "BAUHAUS原文案和专有logo、原历史人物肖像、原数据百分比、底部水印"
+    ],
+    "constraints": [
+      "Verify metric geometry, classification, location and wording by hand.",
+      "Build data-SVG and illustration assets separately.",
+      "No claims of passed testing without a real tested output."
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}

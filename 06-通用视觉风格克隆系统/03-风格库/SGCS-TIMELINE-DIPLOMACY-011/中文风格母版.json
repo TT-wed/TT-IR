@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-TIMELINE-DIPLOMACY-011",
+    "name_zh": "双轨历史事件编年报刊信息图",
+    "name_en": "Parallel Diplomatic Chronology Editorial",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "屏幕截图 2026-12-30 021527.webp",
+      "pixel_size": "504×850",
+      "sha256": "1b2a8953a8266ceeb25241423c0d3834cfdefb85b32be685befb0ed254229fd1",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "编辑／科普领域的双轨历史事件编年报刊信息图；以可验证信息、层级和叙事为先，保留视觉机制不保留原题材",
+    "F02_color_grammar": "白色纸底，左侧冷蓝、右侧淡红、黑灰肖像和浅灰地图",
+    "F03_lighting_logic": "肖像有软灰明暗，统计和注释线不依赖写实光照",
+    "F04_composition_rules": "上部双人对面伸手构图与大标题；下部蓝红双列纵向年表、事件头像及居中地图",
+    "F05_scale_relationships": "一级主视觉显著大于二级图符；定量图形只按真实比例缩放，编辑性大小不得误作数据",
+    "F06_shape_and_linework": "细竖直时间轴、短水平引线、圆形肖像节点，头像细描而日期与轴线硬边",
+    "F07_edge_hierarchy": "焦点、数字、刻度与连接关系用清晰硬边；背景或历史照片可弱化，禁止核心特征模糊",
+    "F08_detail_allocation": "关键读数、主体身份和结构高细节；背景组织与非数据纹饰低细节",
+    "F09_material_texture": "灰阶人物速写，弱水彩灰度、干净新闻纸张底",
+    "F10_subject_context_rules": "主体嵌入图例与文字模块；地图、分类图和装饰区按职能隔离",
+    "F11_visual_density": "上部标题留白、中下部分类簇高密度；注释保持可读",
+    "F12_focal_anchor": "顶端双人大形象及标题为一级锚点；中部双色双轨时间推进",
+    "F13_visual_tension": "大小、冷暖、左右/中心、静态与动态的一级对比必须从图面关系派生",
+    "F14_typography_layout": "报纸标题强层级，注释清晰，紧凑段落按网格对齐",
+    "F15_symbol_geometry": "共享时间轴与事件点，准确年份和前后关系",
+    "F16_negative_constraints": "不复制原具体领导人、国旗外交事件、Historic handshakes标题、年号与新闻社标记；不虚构数据、错误比例、错误解剖、乱码或无关3D"
+  },
+  "adaptation": {
+    "subject": "{{新主题/对象}}",
+    "audience": "{{受众}}",
+    "canvas": "{{画幅}}",
+    "data": "{{经核验的CSV与来源URL}}",
+    "color_projection": "主辅色的职能转译至新题，严格保留数据分类色",
+    "material_translation": "保留功能结构并转为二维媒介语法",
+    "density_relayout": "随真实数据量调整群集和留白，不复制源图精确坐标",
+    "focal_relocation": "将源图人物/物象焦点迁至新研究问题的核心证据",
+    "content_blacklist": [
+      "原具体领导人、国旗外交事件、Historic handshakes标题、年号与新闻社标记"
+    ],
+    "constraints": [
+      "图表尺度、地图位置、分类、关系、文字先人工复核",
+      "从数据轨SVG和画风轨素材分别绘制再装配",
+      "无实证不声明测试通过"
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}

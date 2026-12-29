@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-ANATOMY-SPORT-010",
+    "name_zh": "动态解剖式科学新闻图解",
+    "name_en": "Kinetic Anatomical Editorial Explainer",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "屏幕截图 2026-12-30 021518.webp",
+      "pixel_size": "498×846",
+      "sha256": "3221fa62d436d15250d04686da49c3838806f2ae471017800c59b2d8efc40189",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "编辑／科普领域的动态解剖式科学新闻图解；以可验证信息、层级和叙事为先，保留视觉机制不保留原题材",
+    "F02_color_grammar": "暖白背景，铅笔灰主线、浅薄荷绿/冷青叠层、少量红褐肌肉提示色",
+    "F03_lighting_logic": "铅笔柔灰形体加局部半透明色层；无CG反射",
+    "F04_composition_rules": "纵长报纸页；上端历史/人物横带，中部两名大型动作形态，旁置器材局部与下方过程条",
+    "F05_scale_relationships": "一级主视觉显著大于二级图符；定量图形只按真实比例缩放，编辑性大小不得误作数据",
+    "F06_shape_and_linework": "铅笔速写轮廓、局部肌肉透视和设备剖面放大，引线短促，关键关节必须结构正确",
+    "F07_edge_hierarchy": "焦点、数字、刻度与连接关系用清晰硬边；背景或历史照片可弱化，禁止核心特征模糊",
+    "F08_detail_allocation": "关键读数、主体身份和结构高细节；背景组织与非数据纹饰低细节",
+    "F09_material_texture": "绘图纸感、薄涂色层、线条深浅；不推定真实媒介",
+    "F10_subject_context_rules": "主体嵌入图例与文字模块；地图、分类图和装饰区按职能隔离",
+    "F11_visual_density": "上部标题留白、中下部分类簇高密度；注释保持可读",
+    "F12_focal_anchor": "动作中心有高密解剖描线、上部标题留白；静态技术说明对比运动姿态",
+    "F13_visual_tension": "大小、冷暖、左右/中心、静态与动态的一级对比必须从图面关系派生",
+    "F14_typography_layout": "报纸标题强层级，注释清晰，紧凑段落按网格对齐",
+    "F15_symbol_geometry": "解剖局部放大图、过程示意和精确引线",
+    "F16_negative_constraints": "不复制原剑击项目、选手人物、赛事、How Hong Kong fell in love with fencing及媒体标记；不虚构数据、错误比例、错误解剖、乱码或无关3D"
+  },
+  "adaptation": {
+    "subject": "{{新主题/对象}}",
+    "audience": "{{受众}}",
+    "canvas": "{{画幅}}",
+    "data": "{{经核验的CSV与来源URL}}",
+    "color_projection": "主辅色的职能转译至新题，严格保留数据分类色",
+    "material_translation": "保留功能结构并转为二维媒介语法",
+    "density_relayout": "随真实数据量调整群集和留白，不复制源图精确坐标",
+    "focal_relocation": "将源图人物/物象焦点迁至新研究问题的核心证据",
+    "content_blacklist": [
+      "原剑击项目、选手人物、赛事、How Hong Kong fell in love with fencing及媒体标记"
+    ],
+    "constraints": [
+      "图表尺度、地图位置、分类、关系、文字先人工复核",
+      "从数据轨SVG和画风轨素材分别绘制再装配",
+      "无实证不声明测试通过"
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}

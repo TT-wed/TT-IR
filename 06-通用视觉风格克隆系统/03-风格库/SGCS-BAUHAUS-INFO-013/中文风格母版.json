@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-BAUHAUS-INFO-013",
+    "name_zh": "包豪斯几何模块化混合信息图",
+    "name_en": "Bauhaus Modular Editorial Infographic",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "微信图片_20261230020721_301_28.webp",
+      "pixel_size": "1440×2036",
+      "sha256": "12260bd6ddd40e3d02c37c1cdd87aaf4a0fac5cbe46741964e3fbbd584054c75",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "编辑／科普领域的包豪斯几何模块化混合信息图；以可验证信息、层级和叙事为先，保留视觉机制不保留原题材",
+    "F02_color_grammar": "米色纸底、芥末黄、克莱因蓝近似色、赭橙红与黑灰，低饱和辅助色",
+    "F03_lighting_logic": "二维平面无真实定向光源",
+    "F04_composition_rules": "非对称模块网格，地图、环图、条形、历史人物并列；右侧巨大几何拼贴为主锚点",
+    "F05_scale_relationships": "一级主视觉显著大于二级图符；定量图形只按真实比例缩放，编辑性大小不得误作数据",
+    "F06_shape_and_linework": "圆点、粗弧、直线、矩形和抽象几何群，统计单元清晰独立，局部灰阶历史照片",
+    "F07_edge_hierarchy": "焦点、数字、刻度与连接关系用清晰硬边；背景或历史照片可弱化，禁止核心特征模糊",
+    "F08_detail_allocation": "关键读数、主体身份和结构高细节；背景组织与非数据纹饰低细节",
+    "F09_material_texture": "浅复古纸纹、平涂几何色块；水印不能当装饰复制",
+    "F10_subject_context_rules": "主体嵌入图例与文字模块；地图、分类图和装饰区按职能隔离",
+    "F11_visual_density": "中高密度模块化，统计簇之间必须留白",
+    "F12_focal_anchor": "左侧密集统计模块与右侧巨型几何中心对照，理性网格与弧线活力形成张力",
+    "F13_visual_tension": "大小、冷暖、左右/中心、静态与动态的一级对比必须从图面关系派生",
+    "F14_typography_layout": "装饰几何标题配清楚的无衬线图表字阶",
+    "F15_symbol_geometry": "条形、圆环、地图等多类型图表必须独立自洽",
+    "F16_negative_constraints": "不复制BAUHAUS原文案和专有logo、原历史人物肖像、原数据百分比、底部水印；不虚构数据、错误比例、错误解剖、乱码或无关3D"
+  },
+  "adaptation": {
+    "subject": "{{新主题/对象}}",
+    "audience": "{{受众}}",
+    "canvas": "{{画幅}}",
+    "data": "{{经核验的CSV与来源URL}}",
+    "color_projection": "主辅色的职能转译至新题，严格保留数据分类色",
+    "material_translation": "保留功能结构并转为二维媒介语法",
+    "density_relayout": "随真实数据量调整群集和留白，不复制源图精确坐标",
+    "focal_relocation": "将源图人物/物象焦点迁至新研究问题的核心证据",
+    "content_blacklist": [
+      "BAUHAUS原文案和专有logo、原历史人物肖像、原数据百分比、底部水印"
+    ],
+    "constraints": [
+      "图表尺度、地图位置、分类、关系、文字先人工复核",
+      "从数据轨SVG和画风轨素材分别绘制再装配",
+      "无实证不声明测试通过"
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-EDITORIAL-FACE-OFF-009",
+    "name_en": "Dual-Sided Editorial Portrait Network",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "屏幕截图 2026-12-30 021502.webp",
+      "pixel_size": "495×829",
+      "sha256": "8f49088751711af7183d2a43dc4f4a9cd00e938aea2ab1be80cc215a544eaa8d",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "Editorial scientific infographic grammar: Dual-Sided Editorial Portrait Network. Organize evidence before aesthetics.",
+    "F02_color_grammar": "Color roles: 暖白纸底，左珊瑚粉红、右灰紫蓝，正文炭黑；约束色彩职能而非原人物阵营. Adapt by functional contrast, not by copying the source theme.",
+    "F03_lighting_logic": "Flat diagrams, restrained shading when portrait/sketch is present, no unrequested CGI lighting.",
+    "F04_composition_rules": "Composition: 高纵比报纸版、中央标题、两侧人物关系群集、中央注释穿插. Reflow for new information.",
+    "F05_scale_relationships": "Large primary anchors and subordinate modules; quantitative magnitudes must come from verified data.",
+    "F06_shape_and_linework": "Shape/line grammar: 大侧面灰阶肖像和不同尺寸的圆形人物节点、极细关系曲线；细节优先脸部与连线",
+    "F07_edge_hierarchy": "Hard critical labels, values and connections; simplify supporting background.",
+    "F08_detail_allocation": "High detail for factual anatomy and data marks; lesser detail for decoration.",
+    "F09_material_texture": "Media/texture: 柔和肖像灰阶画法、轻纸张感，其他图形平面简洁. Production method is unknown.",
+    "F10_subject_context_rules": "Integrate subject with evidence annotations while segregating quantitative data, map and non-data decorations.",
+    "F11_visual_density": "Cluster density balanced by readable gutters and whitespace.",
+    "F12_focal_anchor": "Focal system: 标题和双大型肖像为锚点；上疏下密；左右冷暖与大/小人物环形成张力",
+    "F13_visual_tension": "Use visible size, directional, warm/cool, and static/dynamic tension without falsifying data.",
+    "F14_typography_layout": "Legible editorial or geometric typography with deliberate hierarchy; exact text composited after generation.",
+    "F15_symbol_geometry": "Symbol and metric rule: 圆形人物节点与细线；大小仅编辑性层级",
+    "F16_negative_constraints": "Blacklist source-exclusive content (人像身份、具体中美政治人物、原新闻标题The China-US face-off、媒体logo、原关系网络及事件); no fabricated numbers, gibberish labels, wrong anatomy, wrong chart scales or 3D intrusions."
+  },
+  "adaptation": {
+    "subject": "{{new topic / object}}",
+    "audience": "{{audience}}",
+    "canvas": "{{canvas}}",
+    "data": "{{verified CSV and source URLs}}",
+    "color_projection": "Translate color roles, preserve categorical meaning.",
+    "material_translation": "Maintain functional geometry under 2D rendering.",
+    "density_relayout": "Reflow true record count, avoid copying exact placements.",
+    "focal_relocation": "Move focal weight to the new primary evidence.",
+    "content_blacklist": [
+      "人像身份、具体中美政治人物、原新闻标题The China-US face-off、媒体logo、原关系网络及事件"
+    ],
+    "constraints": [
+      "Verify metric geometry, classification, location and wording by hand.",
+      "Build data-SVG and illustration assets separately.",
+      "No claims of passed testing without a real tested output."
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}

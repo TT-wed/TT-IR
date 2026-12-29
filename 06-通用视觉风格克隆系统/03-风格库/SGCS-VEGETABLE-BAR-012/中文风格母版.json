@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-VEGETABLE-BAR-012",
+    "name_zh": "食物轮廓代替柱形图的暗底量化海报",
+    "name_en": "Vegetable Silhouette Quantitative Columns",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "微信图片_20261230020717_298_28.webp",
+      "pixel_size": "1200×1600",
+      "sha256": "8fcd7bacefde93d98fbe769bca6dd8acfdc9461ddca8e4e4def3be1f824ead20",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "编辑／科普领域的食物轮廓代替柱形图的暗底量化海报；以可验证信息、层级和叙事为先，保留视觉机制不保留原题材",
+    "F02_color_grammar": "深墨蓝背景、奶白标题，橙色尖峰与绿/黄/紫色类别物象",
+    "F03_lighting_logic": "二维平面无真实定向光源",
+    "F04_composition_rules": "左上巨幅英文标题，纵向类别图形共用底部年份基线，数字标在图形上方，底部细字注释",
+    "F05_scale_relationships": "一级主视觉显著大于二级图符；定量图形只按真实比例缩放，编辑性大小不得误作数据",
+    "F06_shape_and_linework": "几何扁平蔬菜剪影构成可比较高度，圆润硬边，内部叶脉弱化；最大值突出",
+    "F07_edge_hierarchy": "焦点、数字、刻度与连接关系用清晰硬边；背景或历史照片可弱化，禁止核心特征模糊",
+    "F08_detail_allocation": "关键读数、主体身份和结构高细节；背景组织与非数据纹饰低细节",
+    "F09_material_texture": "2D纯平涂，极弱暗底点状纹理，无3D光线",
+    "F10_subject_context_rules": "主体嵌入图例与文字模块；地图、分类图和装饰区按职能隔离",
+    "F11_visual_density": "低中密度，大标题留白和重复节奏",
+    "F12_focal_anchor": "标题与单一最高峰为双视觉中心；大面积空场中组织紧凑小柱群",
+    "F13_visual_tension": "大小、冷暖、左右/中心、静态与动态的一级对比必须从图面关系派生",
+    "F14_typography_layout": "大号几何黑体标题、大数字标签与小号年份",
+    "F15_symbol_geometry": "象形柱状图；共同零基线，严禁面积和高度重复编码",
+    "F16_negative_constraints": "不复制原Food Inflation广告文案、Brazil Potash品牌、原始年份百分数与蔬菜形状的具体组合；不虚构数据、错误比例、错误解剖、乱码或无关3D"
+  },
+  "adaptation": {
+    "subject": "{{新主题/对象}}",
+    "audience": "{{受众}}",
+    "canvas": "{{画幅}}",
+    "data": "{{经核验的CSV与来源URL}}",
+    "color_projection": "主辅色的职能转译至新题，严格保留数据分类色",
+    "material_translation": "保留功能结构并转为二维媒介语法",
+    "density_relayout": "随真实数据量调整群集和留白，不复制源图精确坐标",
+    "focal_relocation": "将源图人物/物象焦点迁至新研究问题的核心证据",
+    "content_blacklist": [
+      "原Food Inflation广告文案、Brazil Potash品牌、原始年份百分数与蔬菜形状的具体组合"
+    ],
+    "constraints": [
+      "图表尺度、地图位置、分类、关系、文字先人工复核",
+      "从数据轨SVG和画风轨素材分别绘制再装配",
+      "无实证不声明测试通过"
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}

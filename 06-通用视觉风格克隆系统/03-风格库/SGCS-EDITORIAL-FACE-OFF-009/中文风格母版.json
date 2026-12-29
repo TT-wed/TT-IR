@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "system": "SGCS 2.0",
+    "style_id": "SGCS-EDITORIAL-FACE-OFF-009",
+    "name_zh": "对峙式新闻人物关系信息图",
+    "name_en": "Dual-Sided Editorial Portrait Network",
+    "version": "1.0",
+    "status": "extracted",
+    "lock_mode": "balanced",
+    "source": {
+      "filename": "屏幕截图 2026-12-30 021502.webp",
+      "pixel_size": "495×829",
+      "sha256": "8f49088751711af7183d2a43dc4f4a9cd00e938aea2ab1be80cc215a544eaa8d",
+      "upload_date": "2026-12-30",
+      "source_kind": "user_supplied_screenshot",
+      "original_author": "unverified",
+      "publication_date": "unverified",
+      "copyright": "not_cleared_for_public_republication"
+    }
+  },
+  "fixed_style": {
+    "F01_style_identity": "编辑／科普领域的对峙式新闻人物关系信息图；以可验证信息、层级和叙事为先，保留视觉机制不保留原题材",
+    "F02_color_grammar": "暖白纸底，左珊瑚粉红、右灰紫蓝，正文炭黑；约束色彩职能而非原人物阵营",
+    "F03_lighting_logic": "肖像有软灰明暗，统计和注释线不依赖写实光照",
+    "F04_composition_rules": "高纵比报纸版、中央标题、两侧人物关系群集、中央注释穿插",
+    "F05_scale_relationships": "一级主视觉显著大于二级图符；定量图形只按真实比例缩放，编辑性大小不得误作数据",
+    "F06_shape_and_linework": "大侧面灰阶肖像和不同尺寸的圆形人物节点、极细关系曲线；细节优先脸部与连线",
+    "F07_edge_hierarchy": "焦点、数字、刻度与连接关系用清晰硬边；背景或历史照片可弱化，禁止核心特征模糊",
+    "F08_detail_allocation": "关键读数、主体身份和结构高细节；背景组织与非数据纹饰低细节",
+    "F09_material_texture": "柔和肖像灰阶画法、轻纸张感，其他图形平面简洁",
+    "F10_subject_context_rules": "主体嵌入图例与文字模块；地图、分类图和装饰区按职能隔离",
+    "F11_visual_density": "上部标题留白、中下部分类簇高密度；注释保持可读",
+    "F12_focal_anchor": "标题和双大型肖像为锚点；上疏下密；左右冷暖与大/小人物环形成张力",
+    "F13_visual_tension": "大小、冷暖、左右/中心、静态与动态的一级对比必须从图面关系派生",
+    "F14_typography_layout": "报纸标题强层级，注释清晰，紧凑段落按网格对齐",
+    "F15_symbol_geometry": "圆形人物节点与细线；大小仅编辑性层级",
+    "F16_negative_constraints": "不复制人像身份、具体中美政治人物、原新闻标题The China-US face-off、媒体logo、原关系网络及事件；不虚构数据、错误比例、错误解剖、乱码或无关3D"
+  },
+  "adaptation": {
+    "subject": "{{新主题/对象}}",
+    "audience": "{{受众}}",
+    "canvas": "{{画幅}}",
+    "data": "{{经核验的CSV与来源URL}}",
+    "color_projection": "主辅色的职能转译至新题，严格保留数据分类色",
+    "material_translation": "保留功能结构并转为二维媒介语法",
+    "density_relayout": "随真实数据量调整群集和留白，不复制源图精确坐标",
+    "focal_relocation": "将源图人物/物象焦点迁至新研究问题的核心证据",
+    "content_blacklist": [
+      "人像身份、具体中美政治人物、原新闻标题The China-US face-off、媒体logo、原关系网络及事件"
+    ],
+    "constraints": [
+      "图表尺度、地图位置、分类、关系、文字先人工复核",
+      "从数据轨SVG和画风轨素材分别绘制再装配",
+      "无实证不声明测试通过"
+    ]
+  },
+  "verification": {
+    "generated_transfer_count": 0,
+    "human_test": "not_performed",
+    "state": "single_reference_hypothesis"
+  }
+}
