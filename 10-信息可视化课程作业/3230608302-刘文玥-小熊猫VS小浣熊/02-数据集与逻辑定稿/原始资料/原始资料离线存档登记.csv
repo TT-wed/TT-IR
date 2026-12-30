@@ -1,0 +1,18 @@
+﻿source_id,organization,url,published_or_assessed_year,original_file,evidence_note,evidence_locator,archive_date,status,fact_ids
+S01,Smithsonian National Zoo,https://nationalzoo.si.edu/animals/red-panda,未注明,,S01-证据摘记.md,Physical Description；Native Habitat；Food/Eating Habits；Sleep/Social,2026-12-30,官网/机构记录摘记；未保存全文,F001;F003;F004;F005;F014;F015;F018;F019;F020;F025;F030;F031;F038;F039;F040;F044;F045
+S02,WWF UK,https://www.wwf.org.uk/learn/fascinating-facts/red-panda,未注明,,S02-证据摘记.md,Five fascinating facts（五项科普）,2026-12-30,官网/机构记录摘记；未保存全文,F026
+S03,WWF US,https://www.worldwildlife.org/species/red-panda/,未注明,,S03-证据摘记.md,Species facts；Red panda；Threats,2026-12-30,官网/机构记录摘记；未保存全文,F016;F017;F036
+S04,"Animal Diversity Web, University of Michigan",https://animaldiversity.org/accounts/Procyon_lotor/,2001,,S04-证据摘记.md,Scientific Classification；Geographic Range；Habitat；Physical Description；Behavior；Food Habits,2026-12-30,官网/机构记录摘记；未保存全文,F007;F008;F009;F010;F011;F012;F021;F022;F023;F024;F029;F033;F043;F046;F047;F048;F049
+S05,USDA Forest Service,https://research.fs.usda.gov/feis/species-reviews/prlo,1995,,S05-证据摘记.md,索引摘要：Taxonomy；Distribution；Habitat,2026-12-30,搜索索引摘记；原页未成功打开,F027;F032;F041;F042
+S06,Mammal Diversity Database / American Society of Mammalogists,https://www.mammaldiversity.org/taxon/1005802/,未注明,,S06-证据摘记.md,Taxonomy；Taxonomic notes,2026-12-30,官网/机构记录摘记；未保存全文,F002;F006;F013
+S07,Mammal Diversity Database / American Society of Mammalogists,https://www.mammaldiversity.org/taxon/1005892/,未注明,,S07-证据摘记.md,Taxonomy；Distribution；IUCN,2026-12-30,官网/机构记录摘记；未保存全文,F028
+S08,Spanish Government Biodiversity Inventory,https://iepnb.gob.es/areas-tematicas/especies-silvestres/eidos/10586/procyon-lotor-linnaeus-1758,2016,,S08-证据摘记.md,索引摘要：IUCN全球状态与西班牙名录,2026-12-30,搜索索引摘记；原页未成功打开,F035;F037
+S09,San Diego Zoo Wildlife Alliance,https://animals.sandiegozoo.org/animals/red-panda,未注明,,S09-证据摘记.md,Class / Order / Family / Genus；Habitat and Diet,2026-12-30,官网/机构记录摘记；未保存全文,
+S10,San Diego Zoo Wildlife Alliance / IUCN bibliography,https://ielc.libguides.com/sdzg/factsheets/redpanda/bibliography,2015,,S10-证据摘记.md,Bibliography：Glatston等，2015；2017勘误,2026-12-30,官网/机构记录摘记；未保存全文,F034
+S11,IUCN Red List via GBIF,https://www.gbif.org/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3/taxon/41686,2016,S11-GBIF-41686.json,S11-证据摘记.md,GBIF IUCN数据集；taxon ID 41686,2026-12-30,原始文件＋摘记,
+S12,San Diego Zoo Wildlife Alliance / Red panda fact sheet,https://ielc.libguides.com/sdzg/factsheets/redpanda/distribution,未注明,,S12-证据摘记.md,Distribution and Habitat,2026-12-30,官网/机构记录摘记；未保存全文,
+S13,Smithsonian National Zoo,https://nationalzoo.si.edu/animals/news/red-panda-bear-and-more-red-panda-facts,2020,,S13-证据摘记.md,物种分类问答；2020-09-18,2026-12-30,官网/机构记录摘记；未保存全文,
+S14,NCBI Taxonomy,https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9654&mode=Info,未注明,S14-9654.xml,S14-证据摘记.md,NCBI Taxonomy Browser；lineage；TaxId 9654,2026-12-30,原始文件＋摘记,
+补A,日本国立环境研究所 NIES,https://www.nies.go.jp/biodiversity/invasive/DB/detail/10150e.html,未注明,,补A-证据摘记.md,Basic information；Invasion information,2026-12-30,官网/机构记录摘记；未保存全文,
+补B,Natural Earth / QGIS,https://www.naturalearthdata.com/downloads/10m-cultural-vectors/,底图4.1.0,补B-QGIS-world_map.zip,补B-证据摘记.md,10m cultural vectors；QGIS随附底图说明,2026-12-30,原始文件＋摘记,
+补C,IUCN,https://portals.iucn.org/library/sites/library/files/documents/RL-2001-001-2nd.pdf,2012,补C-IUCN-2012.pdf,补C-证据摘记.md,Section IV：IUCN Red List Categories,2026-12-30,原始文件＋摘记,
