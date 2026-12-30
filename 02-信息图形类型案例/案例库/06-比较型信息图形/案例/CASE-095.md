@@ -1,5 +1,9 @@
 # CASE-095｜Left Brain vs Right Brain｜左右脑功能对比模板
 
+![CASE-095 用户提交案例图](../../../案例图/06-比较型信息图形/CASE-095.webp)
+
+> 原图档案：[CASE-095.webp](../../../案例图/06-比较型信息图形/CASE-095.webp)｜用户原文件：`image(20261230-051148).webp`｜原始字节 29400 B｜SHA-256：`f70835fe49badb596299b496c7a23fff133676fe315f6d6508022199b96930f8`。保留用户上传原貌，出处与授权状态见下方。
+
 ## 00｜作品事实与来源
 
 | 字段 | 记录 |
@@ -7,7 +11,7 @@
 | 作品名称 | Left Brain vs Right Brain｜左右脑功能对比模板 |
 | 出处与署名 | [Visme｜Left Brain vs Right Brain - Infographic Template](https://www.visme.co/templates/infographics/left-brain-vs-right-brain-infographic-templates-1425285422/)，原图页脚 Made with Visme；图面无独立设计师及日期，作为模板归档。科学核对：[Nielsen等，PLOS ONE，2013-08-14，doi:10.1371/journal.pone.0071275](https://doi.org/10.1371/journal.pone.0071275)。 |
 | 图面证据 | 用户提供 image(20261230-051148).webp；读图、检索日期 2026-12-30 |
-| 使用与版权 | 个人学术研究、非商业；原图权利归原权利人。公开仓库仅保存原创分析及来源链接，不另上传完整作品。 |
+| 使用与版权 | 仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 ## A｜基础数据逻辑与表现类型
 

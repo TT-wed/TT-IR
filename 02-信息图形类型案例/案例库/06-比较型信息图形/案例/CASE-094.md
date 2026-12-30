@@ -1,5 +1,9 @@
 # CASE-094｜Grapple in the Apple｜费德勒 VS 纳达尔
 
+![CASE-094 用户提交案例图](../../../案例图/06-比较型信息图形/CASE-094.webp)
+
+> 原图档案：[CASE-094.webp](../../../案例图/06-比较型信息图形/CASE-094.webp)｜用户原文件：`image(20261230-051131).webp`｜原始字节 41046 B｜SHA-256：`5d64b477c3fbd5a440964ac944eca464dfb3ead0c4cdb55091bc9cb91a0aed80`。保留用户上传原貌，出处与授权状态见下方。
+
 ## 00｜作品事实与来源
 
 | 字段 | 记录 |
@@ -7,7 +11,7 @@
 | 作品名称 | Grapple in the Apple｜费德勒 VS 纳达尔 |
 | 出处与署名 | Nike 2008 年美网相关宣传活动 Grapple in the Apple。[Luis Maram 2008-08-23设计评论](https://www.luismaram.com/rafael-nadal-vs-roger-federer-caso-nike-us-open/)把该海报归于Nike美网宣传；[Emirates 24|7同期报道](https://www.emirates247.com/eb247/companies-markets/media/don-king-two-tennis-aces-battle-for-nike-ad-campaign-2008-09-10-1.225625)核实活动。个别具体设计人员及原始制作源文件未查明。 |
 | 图面证据 | 用户提供 image(20261230-051131).webp；读图、检索日期 2026-12-30 |
-| 使用与版权 | 个人学术研究、非商业；原图权利归原权利人。公开仓库仅保存原创分析及来源链接，不另上传完整作品。 |
+| 使用与版权 | 仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 ## A｜基础数据逻辑与表现类型
 

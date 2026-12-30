@@ -1,5 +1,9 @@
 # CASE-098｜How Hong Kong fell in love with fencing｜香港击剑运动
 
+![CASE-098 用户提交案例图](../../../案例图/01-混合型信息图形/CASE-098.webp)
+
+> 原图档案：[CASE-098.webp](../../../案例图/01-混合型信息图形/CASE-098.webp)｜用户原文件：`屏幕截图 2026-12-30 021518(1).webp`｜原始字节 37086 B｜SHA-256：`3221fa62d436d15250d04686da49c3838806f2ae471017800c59b2d8efc40189`。保留用户上传原貌，出处与授权状态见下方。
+
 ## 00｜作品事实与来源
 
 | 字段 | 记录 |
@@ -7,7 +11,7 @@
 | 作品名称 | How Hong Kong fell in love with fencing｜香港击剑运动 |
 | 出处与署名 | South China Morning Post（《南华早报》），2025-11-25，[The SCMP Arcade｜How Hong Kong fell in love with fencing](https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/lonelyGraphics/202511A366.html)，检索索引指明 Victor Sanjinez；直接打开受限。用户图为低清版面截图，细小文字不作准确转录。 |
 | 图面证据 | 用户提供 屏幕截图 2026-12-30 021518(1).webp；读图、检索日期 2026-12-30 |
-| 使用与版权 | 个人学术研究、非商业；原图权利归原权利人。公开仓库仅保存原创分析及来源链接，不另上传完整作品。 |
+| 使用与版权 | 仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 ## A｜基础数据逻辑与表现类型
 

@@ -1,5 +1,9 @@
 # CASE-097｜The China-US face-off｜中美人物与议题关系对照
 
+![CASE-097 用户提交案例图](../../../案例图/06-比较型信息图形/CASE-097.webp)
+
+> 原图档案：[CASE-097.webp](../../../案例图/06-比较型信息图形/CASE-097.webp)｜用户原文件：`屏幕截图 2026-12-30 021502(1).webp`｜原始字节 44632 B｜SHA-256：`8f49088751711af7183d2a43dc4f4a9cd00e938aea2ab1be80cc215a544eaa8d`。保留用户上传原貌，出处与授权状态见下方。
+
 ## 00｜作品事实与来源
 
 | 字段 | 记录 |
@@ -7,7 +11,7 @@
 | 作品名称 | The China-US face-off｜中美人物与议题关系对照 |
 | 出处与署名 | South China Morning Post（《南华早报》）2025-04-01印刷档案，[The SCMP Arcade｜The China-US face-off](https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/lonelyGraphics/202504A360.html)（检索索引可确认，直接打开受限）；[SND Archive](https://archive.snd.org/entries/af-33266)列 Rocio Marquez（Senior Designer）、Jessica Folker（Production Editor, China）；[数字版线索](https://multimedia.scmp.com/infographics/news/china/article/3300868/china_us_powers/index.html)直接打开受限。 |
 | 图面证据 | 用户提供 屏幕截图 2026-12-30 021502(1).webp；读图、检索日期 2026-12-30 |
-| 使用与版权 | 个人学术研究、非商业；原图权利归原权利人。公开仓库仅保存原创分析及来源链接，不另上传完整作品。 |
+| 使用与版权 | 仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 ## A｜基础数据逻辑与表现类型
 

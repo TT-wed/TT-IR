@@ -1,5 +1,9 @@
 # CASE-100｜Monumenti a rischio｜意大利濒危文化遗产地点地图
 
+![CASE-100 用户提交案例图](../../../案例图/07-地标-地理型信息图形/CASE-100.webp)
+
+> 原图档案：[CASE-100.webp](../../../案例图/07-地标-地理型信息图形/CASE-100.webp)｜用户原文件：`image(20261230-051410).webp`｜原始字节 352646 B｜SHA-256：`cfaf97c320666cf71face0b46d62aa98cafe0769a4ab6a846f678362056a8628`。保留用户上传原貌，出处与授权状态见下方。
+
 ## 00｜作品事实与来源
 
 | 字段 | 记录 |
@@ -7,7 +11,7 @@
 | 作品名称 | Monumenti a rischio｜意大利濒危文化遗产地点地图 |
 | 出处与署名 | 《Corriere della Sera》（《晚邮报》），2016年5月文化遗产报道。[Italia Nostra Sardegna 2016-05-21博客](https://italianostrasardegna.blogspot.com/2016/05/?m=0)引用同主题地图并提供[原报道](https://www.corriere.it/bello-italia/notizie/salvaguardia-patrimonio-culturale-4fe539d4-1b6e-11e6-92fb-c69e56231518.shtml)与[原图入口](https://www.corriere.it/infografiche/infografiche.shtml?alt=900&larg=100%25&pagina=%2Finfografiche%2F2016%2F05%2Fmonumenti-rischio)；原报入口直读受限，独立作者及确切发刊日待核。图面页脚列 Istat、Carabinieri、Mibac、Italia Nostra、Fondazione Hruby、FAI 等来源线索。 |
 | 图面证据 | 用户提供 image(20261230-051410).webp；读图、检索日期 2026-12-30 |
-| 使用与版权 | 个人学术研究、非商业；原图权利归原权利人。公开仓库仅保存原创分析及来源链接，不另上传完整作品。 |
+| 使用与版权 | 仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 ## A｜基础数据逻辑与表现类型
 

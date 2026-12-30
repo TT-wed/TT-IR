@@ -1,5 +1,9 @@
 # CASE-084｜Uncomfortable Truths（令人不安的真相）
 
+![CASE-084 用户提交案例图](../../../案例图/01-混合型信息图形/CASE-084.webp)
+
+> 原图档案：[CASE-084.webp](../../../案例图/01-混合型信息图形/CASE-084.webp)｜用户原文件：`image(6).webp`｜原始字节 156054 B｜SHA-256：`11fad108b3923b9d816ee966d551330a8857b7b5f000d8eeb950ba5f778c3be6`。保留用户上传原貌，出处与授权状态见下方。
+
 ## 00｜作品事实、来源与使用边界
 
 | 字段 | 记录 |
@@ -12,7 +16,7 @@
 | 底层调查 | 印度 National Family Health Survey 4（NFHS-4，2015–16）；见[泰米尔纳德邦官方事实表](https://www.dhsprogram.com/pubs/pdf/OF31/OF31.TN.pdf)、[IIPS调查数据目录](https://www.iipsdata.ac.in/datacatalog_detail/1) |
 | 外部交叉引证 | [期刊论文参考文献及内容引述（第211、213页）](https://iisjoa.org/sites/default/files/iisjoa/July%20-%20August%202023/17th%20Paper.pdf)；二手来源，只核实作品题名、署名、报纸日期与版次，不代替原始调查 |
 | 证据与采集日期 | 用户提供原图 image(6).webp；2026-12-30读图、核对Flickr及调查机构记录。未取得原报网页独立发表链接或完整微观数据 |
-| 版权 | Flickr原图页明确标注 All rights reserved（保留所有权利）。仅做个人非商业学术研究，公开仓库只存本站原创分析与出处链接，不上传报纸整页图片，不将作品标为开放许可素材 |
+| 版权 | Flickr 原图页明确标注 All rights reserved（保留所有权利）；仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 ## A｜类型结论与基础数据逻辑
 

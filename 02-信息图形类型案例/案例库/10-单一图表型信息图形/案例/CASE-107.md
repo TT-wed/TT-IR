@@ -1,5 +1,9 @@
 # CASE-107｜World Imperia｜世界帝国人口的 ISOTYPE 历史对照
 
+![CASE-107 用户提交案例图](../../../案例图/10-单一图表型信息图形/CASE-107.webp)
+
+> 原图档案：[CASE-107.webp](../../../案例图/10-单一图表型信息图形/CASE-107.webp)｜用户原文件：`image(20261230-053852).webp`｜原始字节 40026 B｜SHA-256：`e9828db955b7199d67000ef05730514cae56f8cc6c23997126b8cddf56fc2b86`。保留用户上传原貌，出处与授权状态见下方。
+
 > 2026-12-30｜增量案例研究；五类基础数据逻辑与17类表现标签分开判定。
 
 ## 00｜作品识别、来源与归档结论
@@ -11,7 +15,7 @@
 | 辅助标签 | 标准ISOTYPE定量图符、比较型；不在03专项重复建立案例 |
 | 作品与出处 | Otto Neurath，《Modern Man in the Making》（1939），图页24，题名 World Imperia。原书页及题注由[西班牙 Reina Sofía 博物馆展览资料，第4页](https://recursos.museoreinasofia.es/Exposiciones/from_posada_to_isotype.pdf#page=4)核对；另见[维也纳大学 Isotype 研究资料（图28）](https://isotype.univie.ac.at/wp-content/uploads/2023/12/Konturen_03_Burke.pdf#page=9)，注明 University of Reading Otto and Marie Neurath Isotype Collection。作者署名按原书，未将具体图符个别设计者推定为独立作者。 |
 | 原图证据 | 用户提交图像 `image(20261230-053852).webp`；读图及检索日期 2026-12-30；不将低清截图等同原始数据源 |
-| 使用边界 | 个人学术研究、非商业；原图著作权归原权利人。公开仓库仅保存原创分析及可查出处，不另上传完整作品。 |
+| 使用边界 | 仅用于个人非商业学术研究。按用户要求归档用户提交原始WebP（不重绘、不裁切、不去水印）；仓库为公开仓库，作品权利归原权利人，公开转载授权仍未核验；不作为开放许可或可商用素材。 |
 
 四个历史截面使用同规格人形符号及一致人口单位，以色块显示各时段帝国人口和其余人口。
 
